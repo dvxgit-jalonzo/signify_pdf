@@ -1,16 +1,27 @@
 # signify_pdf
 
-A new Flutter project.
+**signify_pdf** is a Flutter application for editing and managing PDF files.  
+It allows users to view, edit, and manipulate PDFs using the free **Syncfusion Flutter PDF** package.
+
+## Features
+
+- Edit existing PDF files (modify text, add or remove content)
+- Insert signatures and annotations
+- Create new PDFs from scratch
+- Works with the **Syncfusion Flutter PDF** free community license
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+This project uses Flutter and the [syncfusion_flutter_pdf](https://pub.dev/packages/syncfusion_flutter_pdf) package.
 
-A few resources to get you started if this is your first Flutter project:
+### Prerequisites
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Flutter SDK installed (version 3.0 or higher recommended)
+- Dart SDK
+- An IDE like VSCode or Android Studio
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Installation
+
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/yourusername/signify_pdf.git
